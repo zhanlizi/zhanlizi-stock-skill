@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zhanlizi": {
+      "url": "https://astmcp.sea.gs/mcp",
+      "headers": {
+        "CF-Access-Client-Id": "<CF-ACCESS-CLIENT-ID>",
+        "CF-Access-Client-Secret": "<CF-ACCESS-CLIENT-SECRET>"
+      }
+    }
+  }
+}

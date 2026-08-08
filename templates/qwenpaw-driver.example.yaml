@@ -1,0 +1,28 @@
+# QwenPaw / CoPaw driver 配置 · 复制为 <workspace>/drivers/mcp/zhanlizi.yaml
+# 本文件不含密钥；密钥填在同目录工作区的 credentials.yaml（见 qwenpaw-credentials.snippet.yaml）
+name: zhanlizi
+protocol: mcp
+endpoint:
+  transport: streamable_http
+  url: https://astmcp.sea.gs/mcp
+  headers:
+    CF-Access-Client-Id:
+      source: credential
+      credential: static
+      field: cf_access_client_id
+    CF-Access-Client-Secret:
+      source: credential
+      credential: static
+      field: cf_access_client_secret
+credentials:
+  static:
+    kind: static
+    ref: mcp/zhanlizi
+config:
+  display_name: zhanlizi
+  description: zhanlizi A股数据仓与报告服务
+  tools: null
+enabled: true
+policy:
+  default_effect: allow   # 配好后工具调用不再逐次询问；想保留确认改成 ask
+  rules: []
